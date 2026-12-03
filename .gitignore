@@ -1,0 +1,29 @@
+taskflow-backend/target/
+
+
+# Ignore frontend and backend environment files
+taskflow-frontend/.env
+taskflow-frontend/.env.*
+!taskflow-frontend/.env.example
+
+taskflow-backend/.env
+taskflow-backend/.env.*
+!taskflow-backend/.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node
+node_modules/
+dist/
+build/
+
+# Database
+db.sqlite3
+
+# IDE
+.vscode/
+.idea/

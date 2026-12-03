@@ -1,0 +1,11 @@
+target
+.git
+.env
+*.log
+.idea
+.vscode
+__pycache__
+*.py[cod]
+db.sqlite3
+venv
+.venv
